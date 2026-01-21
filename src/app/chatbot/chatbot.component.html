@@ -1,0 +1,58 @@
+<div class="chatbot-wrapper">
+  <div class="chatbot">
+    <h3>AI Assistant</h3>
+    <div id="chat"></div>
+
+    <div id="chat" class="chat-body"></div>
+
+    <div class="input-area">
+      <input #inputField 
+             type="text" 
+             placeholder="Type a message..." 
+             (keydown.enter)="send()" />
+      <button (click)="send()">
+        <span class="send-icon">➤</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- <div class="chatbot">
+    <h3>AI Assistant</h3>
+    
+    <div id="chat" class="chat-display">
+      <div *ngFor="let msg of messages" 
+           [ngClass]="{'user-msg': msg.self, 'ai-msg': !msg.self}" 
+           class="msg">
+        <span class="bubble">{{ msg.text }}</span>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input #inputField 
+             [(ngModel)]="userInput" 
+             placeholder="Type a message..." 
+             (keydown.enter)="sendMessage()" />
+      <button (click)="sendMessage()">Send</button>
+    </div>
+  </div>
+</div> -->
+
+<!-- <div class="chatbot-wrapper">
+  <div class="chatbot">
+
+      <h3>AI Assistant</h3>
+  
+    <div id="chat" class="chat-body"></div>
+
+    <div class="input-area">
+      <input #inputField 
+             type="text" 
+             placeholder="Type a message..." 
+             (keydown.enter)="send()" />
+      <button (click)="send()">
+        <span class="send-icon">➤</span>
+      </button>
+    </div>
+  </div>
+</div> -->
